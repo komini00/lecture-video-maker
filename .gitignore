@@ -1,0 +1,15 @@
+# API keys
+.env
+scripts/.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Output files
+output/
+
+# IDE
+.vscode/
+.idea/
